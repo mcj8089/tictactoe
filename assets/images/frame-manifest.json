@@ -1,0 +1,46 @@
+{
+  "game": "tictactoe",
+  "designResolution": { "w": 960, "h": 540 },
+  "frames": [],
+  "backgrounds": [
+    {
+      "id": "bg_main",
+      "file": "assets/images/bg_main.png",
+      "purpose": "对局桌面背景：温暖木质桌面 + 柔和渐变光晕，中央留出棋盘区域",
+      "size": [960, 540],
+      "transparent": false,
+      "note": "禁止纯色；中央区域亮度略低以衬托棋盘"
+    }
+  ],
+  "ui": {
+    "mode": "css-svg-only",
+    "components": [
+      "btn-primary", "btn-secondary", "btn-icon",
+      "panel", "score-panel", "turn-indicator",
+      "modal", "toast", "share-panel", "boot-screen",
+      "tutorial-hint", "badge-star", "timer-bar"
+    ],
+    "note": "全部 styles.css 材质组件 + 内联 SVG 图标，0 次生图"
+  },
+  "fx": [
+    {
+      "id": "fx_win_line",
+      "type": "particle",
+      "note": "三连命中时 Phaser 粒子（金色星星/闪光），0 次生图"
+    },
+    {
+      "id": "fx_piece_drop",
+      "type": "particle",
+      "note": "落子时小波纹扩散，0 次生图"
+    }
+  ],
+  "pieces": {
+    "mode": "svg-vector",
+    "note": "X 与 O 用 Phaser Graphics / SVG 绘制，商店换肤=切换配色/线宽/圆角主题变量，0 次生图",
+    "skins": [
+      { "id": "classic", "xColor": "#e74c3c", "oColor": "#3498db", "width": 14 },
+      { "id": "neon",    "xColor": "#00ffcc", "oColor": "#ff00aa", "width": 12 },
+      { "id": "wood",    "xColor": "#8b5a2b", "oColor": "#d4a76a", "width": 16 }
+    ]
+  }
+}

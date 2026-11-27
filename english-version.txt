@@ -1,0 +1,27 @@
+Tic Tac Toe — Game Info (English)
+=================================
+
+Title:
+Tic Tac Toe — Classic 3x3 Puzzle Battle
+
+Category:
+Casual (Board · Puzzle · Strategy · 2D · Single-player vs CPU · Browser · Free)
+
+TAGS:
+Casual, Board Game, Puzzle, Strategy, Tic Tac Toe, Noughts and Crosses, 2D, Single-player, Level-Based, Brain Teaser, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Touch Controls, Mouse Controls, Family Friendly
+
+Short Description:
+Tic Tac Toe is the classic 3x3 puzzle battle rebuilt as a 15-level career. Tap an empty cell to drop your X, line up three in a row, and beat the CPU in best-of-3 matches. The opponent starts playing random, then learns to block your wins and take the center, and from level eight onward it plays a perfect game. Win matches to earn up to three stars per level and unlock three board skins: Classic, Neon and Wood. Free in your browser.
+
+How to Play:
+The board is the one you already know. A 3x3 grid, you are X, the CPU is O. Tap an empty cell and your mark drops in. Line up three of your marks — horizontal, vertical or diagonal — and you win the round. Fill all nine cells with no line and it is a draw.
+
+Matches are best of three. First to two round wins takes the match and clears the level. There is no single-round runback; one bad round just means you have to take the next two. The CPU pauses about 600 milliseconds after your move, so there is time to read the board between turns.
+
+Fifteen levels, and the CPU actually gets good. Level one to three: it plays random, with a 55% chance of a mistake dropping to 35%. Level four to seven: it starts winning when it can, blocks your open two-in-a-row, and picks the center or a corner instead of a random edge. Level eight and up: mistake rate hits zero and it plays a perfect game — the classic unbeatable opening response.
+
+Scoring is stars, not just a win. Clear the match and you bank one star. Take two rounds straight without dropping one, and you get the third. A single dropped round lands you on two stars. It is small, but it is the difference between clearing level eight and actually beating the perfect CPU clean.
+
+Three board skins sit in the shop. Classic is the clean white grid you grew up with. Neon is a dark board with glowing X and O marks. Wood is a warm wooden table. Switch any time; it does not change the AI, only how the board looks.
+
+Pause backs you out, share sends a score card to a friend, and progress saves locally so a run you left at level ten waits where you left it. Free, no install, no account. Tap a square. Block the fork.
